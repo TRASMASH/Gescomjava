@@ -60,6 +60,6 @@ public class Client {
     public void setCaClient(double caClient) { this.caClient = caClient; }
     public Categorie getUneCategorie() { return uneCategorie; }
     public void setUneCategorie(Categorie uneCategorie) { this.uneCategorie = uneCategorie; }
-    public List<Commande> getLesCommandes() { return lesCommandes; }
+    public static List<Commande> getLesCommandes() { return lesCommandes; }
     public void setLesCommandes(List<Commande> lesCommandes) { this.lesCommandes = lesCommandes; }
 }

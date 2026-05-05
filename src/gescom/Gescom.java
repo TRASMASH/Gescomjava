@@ -43,6 +43,8 @@ public class Gescom {
                 case 8:
                     afficherCaClients(unRepresentant);
                     break;
+                case 9:
+                    topVentes(unRepresentant);
             }
             choix = menu();
         }
@@ -58,6 +60,7 @@ public class Gescom {
         System.out.println("6..Supprimer une ligne d'une commande");
         System.out.println("7..Afficher le CA d'un client");
         System.out.println("8..Afficher le CA de tous les clients");
+        System.out.println("9..Afficher le top ventes");
         System.out.println("0..Quitter");
 
         Scanner sc = new Scanner(System.in);
@@ -66,6 +69,24 @@ public class Gescom {
         return choix;
     }
 
+    private static void topVentes(Representant unRepresentant) {
+        List<Article> lesArticle = new ArrayList<>();
+        if (unRepresentant.getLesClients() !=null ){
+            for (Client client : unRepresentant.getLesClients()) {
+                if (client.getLesCommandes() != null) {
+                    for (Commande cmd : Client.getLesCommandes()){
+                        if (cmd.getLesLignes() != null) {
+                            for (Ligne l : cmd.getLesLignes())
+                                Article art = l.getUnArticle();
+                            if ()
+
+                        }
+                    }
+                }
+            }
+        }
+
+    }
     private static void afficherCaClient(Representant unRepresentant) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Saisir l'id du client : ");
